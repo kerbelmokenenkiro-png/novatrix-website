@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="NOVATRIX Technologies - Innovate. Build. Transform.">
+
+    <meta name="theme-color" content="#080D18">
+
+    <title>NOVATRIX Technologies</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- CUSTOM CURSOR -->
+
+    <div class="custom-cursor" id="customCursor"></div>
+
+
+    <!-- LOADING SCREEN -->
+
+    <div class="loader" id="loader">
+
+        <div class="loader-content">
+
+            <h1 class="loader-logo">
+                NOVA<span>TRIX</span>
+            </h1>
+
+            <div class="loader-spinner"></div>
+
+            <p>INNOVATE. BUILD. TRANSFORM.</p>
+
+        </div>
+
+    </div>
+
+
+    <!-- SCROLL PROGRESS -->
+
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+
+    <!-- HEADER -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                NOVA<span>TRIX</span>
+            </a>
+
+            <button
+                class="theme-btn"
+                id="themeBtn"
+                aria-label="Switch to light mode">
+
+                ☀️
+
+            </button>
+
+            <button
+                class="menu-btn"
+                id="menuBtn"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="navLinks">
+
+                ☰
+
+            </button>
+
+            <div class="nav-links" id="navLinks">
+
+                <a href="#home">Home</a>
+
+                <a href="#about">About</a>
+
+                <a href="#services">Services</a>
+                
+                <a href="#pricing">pricing</a>
+
+                <a href="#gallery">Gallery</a>
+
+                <a href="#faq">FAQ</a>
+                
+                <a href="#account">Account</a>
+
+                <a href="#contact">Contact</a>
+
+            </div>
+
+        </nav>
+
+
+        <!-- SEARCH SECTION -->
+
+        <div class="search-container">
+
+            <form id="searchForm">
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search our website..."
+                    required>
+
+                <button type="submit">🔍</button>
+
+            </form>
+
+            <p id="searchMessage"></p>
+
+        </div>
+
+    </header>
+    
+    <div id="protectedContent" style="display: none;">
+        <!-- እዚህ ውስጥ ያለው <main> እና <footer> ሁሉ -->
+    </div>
+
+    <!-- MAIN CONTENT -->
+
+    <main>
+
+
+        <!-- HERO SECTION -->
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="subtitle">
+                    WELCOME TO NOVATRIX
+                </p>
+
+                <h1>
+                    Innovate.<br>
+                    <span>Build.</span> Transform.
+                </h1>
+
+                <p class="description">
+
+                    We create modern digital experiences
+                    through technology, creativity and innovation.
+
+                </p>
+
+                <a href="#services" class="btn">
+                    Explore Services →
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- IMAGE SLIDER -->
+
+        <section class="slider-section">
+
+            <p class="section-subtitle">
+                DISCOVER NOVATRIX
+            </p>
+
+            <h2>
+                Innovation in <span>Motion</span>
+            </h2>
+
+            <div class="slider" id="slider">
+
+                <div class="slide active">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1000"
+                        alt="Technology team">
+
+                    <div class="slide-caption">
+
+                        <h3>Technology & Innovation</h3>
+
+                        <p>
+                            Building a smarter digital future.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="slide">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1000"
+                        alt="Web development">
+
+                    <div class="slide-caption">
+
+                        <h3>Web Development</h3>
+
+                        <p>
+                            Creating modern digital experiences.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="slide">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=1000"
+                        alt="Creative design">
+
+                    <div class="slide-caption">
+
+                        <h3>Creative Design</h3>
+
+                        <p>
+                            Turning ideas into reality.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <button
+                    class="slider-btn prev"
+                    id="prevSlide"
+                    aria-label="Previous slide">
+
+                    ❮
+
+                </button>
+
+                <button
+                    class="slider-btn next"
+                    id="nextSlide"
+                    aria-label="Next slide">
+
+                    ❯
+
+                </button>
+
+                <div
+                    class="slider-dots"
+                    id="sliderDots">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+
+        <section id="about" class="section">
+
+            <h2>
+                About <span>Us</span>
+            </h2>
+
+            <p>
+
+                NOVATRIX is a growing digital technology brand
+                focused on building modern websites and
+                digital solutions.
+
+            </p>
+
+        </section>
+
+
+        <!-- STATISTICS SECTION -->
+
+        <section class="stats-section">
+
+            <div class="stat-box">
+
+                <h2 class="counter" data-target="25">0</h2>
+
+                <p>Projects</p>
+
+            </div>
+
+            <div class="stat-box">
+
+                <h2 class="counter" data-target="15">0</h2>
+
+                <p>Happy Clients</p>
+
+            </div>
+
+            <div class="stat-box">
+
+                <h2 class="counter" data-target="5">0</h2>
+
+                <p>Years Experience</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SERVICES SECTION -->
+
+        <section
+            id="services"
+            class="section services-section">
+
+            <p class="section-subtitle">
+                WHAT WE DO
+            </p>
+
+            <h2>
+                Our <span>Services</span>
+            </h2>
+
+            <p>
+
+                We provide creative and modern digital solutions
+                to help businesses grow.
+
+            </p>
+
+
+            <div class="cards">
+
+
+                <!-- SERVICE 1 -->
+
+                <div class="card">
+
+                    <div class="card-icon"
+                        aria-hidden="true">
+
+                        💻
+
+                    </div>
+
+                    <h3>Web Development</h3>
+
+                    <p>
+
+                        Modern, responsive and powerful websites
+                        built with clean code and modern technologies.
+
+                    </p>
+
+                    <a href="#contact" class="card-link">
+                        Learn More →
+                    </a>
+
+                </div>
+
+
+                <!-- SERVICE 2 -->
+
+                <div class="card">
+
+                    <div class="card-icon"
+                        aria-hidden="true">
+
+                        🎨
+
+                    </div>
+
+                    <h3>Web Design</h3>
+
+                    <p>
+
+                        Beautiful and user-friendly interfaces
+                        designed to create better digital experiences.
+
+                    </p>
+
+                    <a href="#contact" class="card-link">
+                        Learn More →
+                    </a>
+
+                </div>
+
+
+                <!-- SERVICE 3 -->
+
+                <div class="card">
+
+                    <div class="card-icon"
+                        aria-hidden="true">
+
+                        ⚙️
+
+                    </div>
+
+                    <h3>Digital Solutions</h3>
+
+                    <p>
+
+                        Smart technology solutions that help
+                        businesses solve problems and work efficiently.
+
+                    </p>
+
+                    <a href="#contact" class="card-link">
+                        Learn More →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+        
+        <!-- STEP 20 - PRICING SECTION -->
+
+    <section id="pricing" class="section pricing-section">
+    
+        <p class="section-subtitle">OUR PRICING</p>
+    
+        <h2>Choose Your <span>Plan</span></h2>
+    
+        <p>Flexible solutions for different project needs.</p>
+    
+        <div class="pricing-container">
+        
+        <!-- STARTER PLAN -->
+        
+        <div class="pricing-card">
+            
+            <h3>Starter</h3>
+            
+            <p class="plan-description">
+                For simple website projects.
+            </p>
+            
+            <h2>Custom</h2>
+            
+            <ul>
+                <li>✓ Responsive Design</li>
+                <li>✓ Basic Website</li>
+                <li>✓ Contact Form</li>
+                <li>✓ Basic Support</li>
+            </ul>
+            
+            <a href="#contact" class="btn">
+                Get Started
+            </a>
+            
+        </div>
+        
+        
+        <!-- PROFESSIONAL PLAN -->
+        
+        <div class="pricing-card featured">
+            
+            <span class="popular">POPULAR</span>
+            
+            <h3>Professional</h3>
+            
+            <p class="plan-description">
+                For growing businesses.
+            </p>
+            
+            <h2>Custom</h2>
+            
+            <ul>
+                <li>✓ Everything in Starter</li>
+                <li>✓ Advanced Design</li>
+                <li>✓ Interactive Features</li>
+                <li>✓ SEO Setup</li>
+                <li>✓ Priority Support</li>
+            </ul>
+            
+            <a href="#contact" class="btn">
+                Get Started
+            </a>
+            
+        </div>
+        
+        
+        <!-- BUSINESS PLAN -->
+        
+        <div class="pricing-card">
+            
+            <h3>Business</h3>
+            
+            <p class="plan-description">
+                For advanced digital projects.
+            </p>
+            
+            <h2>Custom</h2>
+            
+            <ul>
+                <li>✓ Everything in Professional</li>
+                <li>✓ Custom Development</li>
+                <li>✓ Advanced Features</li>
+                <li>✓ Performance Optimization</li>
+                <li>✓ Dedicated Support</li>
+            </ul>
+            
+            <a href="#contact" class="btn">
+                Contact Us
+            </a>
+            
+        </div>
+        
+    </div>
+    
+    </section>
+
+
+        <!-- PROJECT GALLERY -->
+
+        <section
+            id="gallery"
+            class="section gallery-section">
+
+            <p class="section-subtitle">
+                OUR PORTFOLIO
+            </p>
+
+            <h2>
+                Our Latest <span>Projects</span>
+            </h2>
+
+            <p>
+                Explore our creative digital work.
+            </p>
+
+
+            <div class="gallery-container">
+
+
+                <div class="gallery-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600"
+                        alt="Website analytics project"
+                        loading="lazy">
+
+                    <div class="gallery-overlay">
+
+                        <h3>Web Development</h3>
+
+                        <p>Modern Website Design</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="gallery-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=600"
+                        alt="Creative graphic design"
+                        loading="lazy">
+
+                    <div class="gallery-overlay">
+
+                        <h3>UI / UX Design</h3>
+
+                        <p>Creative Digital Experience</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="gallery-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600"
+                        alt="Technology team working"
+                        loading="lazy">
+
+                    <div class="gallery-overlay">
+
+                        <h3>Digital Solutions</h3>
+
+                        <p>Technology and Innovation</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="gallery-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600"
+                        alt="Programming code"
+                        loading="lazy">
+
+                    <div class="gallery-overlay">
+
+                        <h3>Programming</h3>
+
+                        <p>Modern Software Development</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TESTIMONIALS SECTION -->
+
+        <section class="section testimonials-section">
+
+            <p class="section-subtitle">
+                TESTIMONIALS
+            </p>
+
+            <h2>
+                What People <span>Say</span>
+            </h2>
+
+            <p>
+                Example testimonials showcasing our services.
+            </p>
+
+
+            <div class="testimonials-container">
+
+
+                <div class="testimonial-card">
+
+                    <div class="stars">
+                        ★★★★★
+                    </div>
+
+                    <p>
+
+                        "Amazing design and excellent digital
+                        solutions. The experience was wonderful!"
+
+                    </p>
+
+                    <h3>Alex Morgan</h3>
+
+                    <span>Business Owner</span>
+
+                </div>
+
+
+                <div class="testimonial-card">
+
+                    <div class="stars">
+                        ★★★★★
+                    </div>
+
+                    <p>
+
+                        "Professional work, modern design,
+                        and great attention to detail."
+
+                    </p>
+
+                    <h3>Sarah Johnson</h3>
+
+                    <span>Entrepreneur</span>
+
+                </div>
+
+
+                <div class="testimonial-card">
+
+                    <div class="stars">
+                        ★★★★★
+                    </div>
+
+                    <p>
+
+                        "A creative approach to solving digital
+                        problems. Highly impressive!"
+
+                    </p>
+
+                    <h3>Daniel Smith</h3>
+
+                    <span>Developer</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- NEWSLETTER SECTION -->
+
+        <section class="newsletter-section">
+
+            <div class="newsletter-content">
+
+                <p class="section-subtitle">
+                    STAY UPDATED
+                </p>
+
+                <h2>
+                    Subscribe to Our <span>Newsletter</span>
+                </h2>
+
+                <p>
+                    Get the latest technology updates and news.
+                </p>
+
+
+                <form id="newsletterForm">
+
+                    <input
+                        type="email"
+                        id="newsletterEmail"
+                        placeholder="Enter your email address"
+                        required>
+
+                    <button type="submit" class="btn">
+                        Subscribe →
+                    </button>
+
+                </form>
+
+                <p id="newsletterMessage"></p>
+
+            </div>
+
+        </section>
+
+
+        <!-- FAQ SECTION -->
+
+        <section
+            id="faq"
+            class="section faq-section">
+
+            <p class="section-subtitle">
+                FAQ
+            </p>
+
+            <h2>
+                Frequently Asked <span>Questions</span>
+            </h2>
+
+            <p>
+                Find answers to common questions.
+            </p>
+
+
+            <div class="faq-container">
+
+
+                <div class="faq-item">
+
+                    <button class="faq-question">
+
+                        What is NOVATRIX Technologies?
+
+                        <span>+</span>
+
+                    </button>
+
+                    <div class="faq-answer">
+
+                        <p>
+
+                            NOVATRIX Technologies is a technology
+                            brand focused on modern digital solutions.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="faq-item">
+
+                    <button class="faq-question">
+
+                        What services do you offer?
+
+                        <span>+</span>
+
+                    </button>
+
+                    <div class="faq-answer">
+
+                        <p>
+
+                            We offer web development, web design,
+                            and digital solutions.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="faq-item">
+
+                    <button class="faq-question">
+
+                        How can I contact you?
+
+                        <span>+</span>
+
+                    </button>
+
+                    <div class="faq-answer">
+
+                        <p>
+
+                            You can contact us through our
+                            contact form or email.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="faq-item">
+
+                    <button class="faq-question">
+
+                        Can I request a website?
+
+                        <span>+</span>
+
+                    </button>
+
+                    <div class="faq-answer">
+
+                        <p>
+
+                            Yes! Send us your project details
+                            through the contact form.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+        
+        <!-- STEP 21 - LOGIN / SIGN UP -->
+
+<section id="account" class="section account-section">
+
+    <p class="section-subtitle">YOUR ACCOUNT</p>
+
+    <h2>Welcome to <span>NOVATRIX</span></h2>
+
+    <div class="account-container">
+
+        <div class="account-tabs">
+
+            <button class="account-tab active" id="loginTab">
+                Login
+            </button>
+
+            <button class="account-tab" id="signupTab">
+                Sign Up
+            </button>
+
+        </div>
+
+        <!-- LOGIN FORM -->
+
+        <form id="loginForm" class="account-form">
+
+            <h3>Welcome Back!</h3>
+
+            <input
+                type="email"
+                id="loginEmail"
+                placeholder="Email Address"
+                required>
+
+            <input
+                type="password"
+                id="loginPassword"
+                placeholder="Password"
+                required>
+
+            <button type="submit" class="btn">
+                Login →
+            </button>
+
+        </form>
+
+
+        <!-- SIGN UP FORM -->
+
+        <form id="signupForm" class="account-form hidden">
+
+            <h3>Create Account</h3>
+
+            <input
+                type="text"
+                id="signupName"
+                placeholder="Full Name"
+                required>
+
+            <input
+                type="email"
+                id="signupEmail"
+                placeholder="Email Address"
+                required>
+
+            <input
+                type="password"
+                id="signupPassword"
+                placeholder="Create Password"
+                minlength="8"
+                required>
+
+            <button type="submit" class="btn">
+                Create Account →
+            </button>
+
+        </form>
+
+        <p id="accountMessage"></p>
+        <button id="logoutBtn" class="btn" style="display: none; margin-top: 15px; background: #e74c3c;">
+            Logout
+        </button>
+    </div>
+
+</section>
+
+
+        <!-- CONTACT SECTION -->
+
+        <section
+            id="contact"
+            class="section contact-section">
+
+            <p class="section-subtitle">
+                GET IN TOUCH
+            </p>
+
+            <h2>
+                Let's <span>Connect</span>
+            </h2>
+
+            <p>
+                Have a project in mind? Send us a message.
+            </p>
+
+
+            <form id="contactForm" class="contact-form">
+
+
+                <div class="form-group">
+
+                    <label for="name">
+                        Your Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your name"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="email">
+                        Your Email
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="message">
+                        Your Message
+                    </label>
+
+                    <textarea
+                        id="message"
+                        rows="5"
+                        placeholder="Write your message..."
+                        required></textarea>
+
+                </div>
+
+
+                <button type="submit" class="btn">
+                    Send Message →
+                </button>
+
+            </form>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 NOVATRIX Technologies. All rights reserved.
+        </p>
+
+        <p>
+            Innovate. Build. Transform.
+        </p>
+
+    </footer>
+
+
+    <!-- BACK TO TOP -->
+
+    <button
+        id="backToTop"
+        class="back-to-top"
+        aria-label="Back to top">
+
+        ↑
+
+    </button>
+
+
+    <!-- JAVASCRIPT -->
+    
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
