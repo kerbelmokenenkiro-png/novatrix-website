@@ -351,23 +351,21 @@ signupForm.addEventListener("submit", async (event) => {
   const email = document.getElementById("signupEmail").value;
   const password = document.getElementById("signupPassword").value;
 
-  const { data, error } = await db.auth.signUp({ email, password });
+  const { data, error } = await db.auth.signUp({
+    email,
+    password,
+    options: {
+      data: { full_name: name }
+    }
+  });
 
   if (error) {
     accountMessage.textContent = "ስህተት: " + error.message;
     return;
   }
 
-  if (data.user) {
-    await db.from("profiles").insert({
-      id: data.user.id,
-      full_name: name,
-      email: email,
-    });
-  }
-
   accountMessage.textContent =
-    "መዝገብ ተፈጥሯል! ኢሜይልህን አረጋግጥ ✅";
+    "መዝገብ ተፈጥሯል! ኢሜይልህን አረጋግጠህ Login አድርግ ✅";
   signupForm.reset();
 });
 
