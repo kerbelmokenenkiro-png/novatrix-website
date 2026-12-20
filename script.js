@@ -326,6 +326,7 @@ const signupTab = document.getElementById("signupTab");
 const loginForm = document.getElementById("loginForm");
 const signupForm = document.getElementById("signupForm");
 const accountMessage = document.getElementById("accountMessage");
+const logoutBtn = document.getElementById("logoutBtn"); // <-- ከላይ አምጥተነዋል
 
 loginTab.addEventListener("click", () => {
   loginForm.classList.remove("hidden");
@@ -351,21 +352,22 @@ signupForm.addEventListener("submit", async (event) => {
   const email = document.getElementById("signupEmail").value;
   const password = document.getElementById("signupPassword").value;
 
-  const { data, error } = await db.auth.signUp({
-    email,
-    password,
-    options: {
-      data: { full_name: name }
-    }
-  });
+  const { data, error } = await db.auth.signUp({ email, password });
 
   if (error) {
     accountMessage.textContent = "ስህተት: " + error.message;
     return;
   }
 
-  accountMessage.textContent =
-    "መዝገብ ተፈጥሯል! ኢሜይልህን አረጋግጠህ Login አድርግ ✅";
+  if (data.user) {
+    await db.from("profiles").insert({
+      id: data.user.id,
+      full_name: name,
+      email: email,
+    });
+  }
+
+  accountMessage.textContent = "መዝገብ ተፈጥሯል! ኢሜይልህን አረጋግጥ ✅";
   signupForm.reset();
 });
 
@@ -376,10 +378,7 @@ loginForm.addEventListener("submit", async (event) => {
   const email = document.getElementById("loginEmail").value;
   const password = document.getElementById("loginPassword").value;
 
-  const { error } = await db.auth.signInWithPassword({
-    email,
-    password,
-  });
+  const { error } = await db.auth.signInWithPassword({ email, password });
 
   if (error) {
     accountMessage.textContent = "ስህተት: " + error.message;
@@ -388,41 +387,20 @@ loginForm.addEventListener("submit", async (event) => {
 
   accountMessage.textContent = "በተሳካ ሁኔታ ገብተሃል ✅";
   loginForm.reset();
-  unlockWebsite();
-  
-  logoutBtn.style.display = "block";
-});
-// ===== CHECK IF USER IS LOGGED IN =====
-const protectedContent = document.getElementById("protectedContent");
-
-db.auth.getSession().then(({ data: { session } }) => {
-  if (session) {
-    // ተጠቃሚው ገብቷል — ዌብሳይቱን አሳይ
-    protectedContent.style.display = "block";
-  } else {
-    // አልገባም — ወደ Account ክፍል ሂድ
-    protectedContent.style.display = "none";
-    document.getElementById("account").scrollIntoView();
-  }
 });
 
-// ሲገባ ወዲያውኑ ዌብሳይቱን አሳይ
-db.auth.onAuthStateChange((event, session) => {
-  if (session) {
-    protectedContent.style.display = "block";
-  } else {
-    protectedContent.style.display = "none";
-  }
-});
 // ===== LOGIN GATE (ተጠቃሚ ካልገባ ዋናውን ዌብሳይት ደብቅ) =====
 function lockWebsite() {
   document.body.classList.add("locked");
+  logoutBtn.style.display = "none";
 }
 
 function unlockWebsite() {
   document.body.classList.remove("locked");
+  logoutBtn.style.display = "block";
 }
 
+// ገጹ ሲጫን ተጠቃሚው መግባቱን አረጋግጥ
 db.auth.getSession().then(({ data: { session } }) => {
   if (session) {
     unlockWebsite();
@@ -431,25 +409,26 @@ db.auth.getSession().then(({ data: { session } }) => {
     document.getElementById("account").scrollIntoView();
   }
 });
-// ===== LOGOUT (ቀላልና የተረጋገጠ) =====
-const logoutBtn = document.getElementById("logoutBtn");
 
+// ሲገባ ወይም ሲወጣ ወዲያውኑ ቀይር
+db.auth.onAuthStateChange((event, session) => {
+  if (session) {
+    unlockWebsite();
+  } else {
+    lockWebsite();
+  }
+});
+
+// ===== LOGOUT =====
 if (logoutBtn) {
-  // ተጠቃሚው መግባቱን ሲያረጋግጥ ቁልፉን አሳይ
-  db.auth.getSession().then(({ data: { session } }) => {
-    logoutBtn.style.display = session ? "block" : "none";
-  });
-  
-  // ሲጫን አስወጣ
   logoutBtn.addEventListener("click", async () => {
     const { error } = await db.auth.signOut();
-    
+
     if (error) {
       alert("ስህተት: " + error.message);
       return;
     }
-    
-    // ወደ Login ገጽ ተመልስ
+
     window.location.reload();
   });
 }
