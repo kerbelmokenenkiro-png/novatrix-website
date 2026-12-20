@@ -37,6 +37,7 @@ padding: 20px 6%;
 display: flex;
 align-items: center;
 justify-content: space-between;
+position: relative;
 }
 
 .logo {
@@ -327,7 +328,7 @@ font-size: 13px;
 }
 
 .nav-links.active {
-    max-height: 300px;
+    max-height: 450px;
     opacity: 1;
     padding: 15px 6%;
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
